@@ -1,6 +1,3 @@
-# 로컬에서 수정
-# 수정하기 충돌테스트
-
 # 👋 Hello, I'm Leo!!
 
 **AI Orchestration Learner | Agentic AI Enthusiast | AI Automation**
